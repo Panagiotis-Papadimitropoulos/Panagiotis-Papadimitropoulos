@@ -1,6 +1,6 @@
 # Panagiotis Papadimitropoulos
 
-I’m a research engineer in the Barbier Lab at Linköping University. I make my first steps in behavioural neuroscience and try to keep up with the implementation of tools for my research.
+I’m a research engineer in the Barbier Lab at Linköping University. I make my first steps in behavioural neuroscience and try to keep up with the implementation of new tools for my research.
 
 ### Featured project
 
