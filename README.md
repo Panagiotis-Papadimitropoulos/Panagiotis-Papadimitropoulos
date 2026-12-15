@@ -1,12 +1,12 @@
 # Panagiotis Papadimitropoulos
 
-I’m a research engineer in the Barbier Lab at Linköping University. I work on neuroscience and build tools for analysing fluorescence microscopy images.
+I’m a research engineer in the Barbier Lab at Linköping University. I make my first steps in behavioural neuroscience and try to keep up with the implementation of new models for my research.
 
 ### Featured project
 
-**[ICHNOS](https://github.com/Panagiotis-Papadimitropoulos/ICHNOS)** is an interactive QuPath tool for reviewing cell detections, tuning fluorescence cutoffs, and exporting counts.
+**[ICHNOS](https://github.com/Panagiotis-Papadimitropoulos/ICHNOS)** is an interactive QuPath analysis approach i developed to help our Lab tackle problems with segmantation analysis.
 
-[Try ICHNOS with the synthetic example](https://github.com/Panagiotis-Papadimitropoulos/ICHNOS/tree/main/examples)
+[Try ICHNOS with the synthetic example and feel free to give me any thoughts/feedback](https://github.com/Panagiotis-Papadimitropoulos/ICHNOS/tree/main/examples)
 
 <!--
 **Panagiotis-Papadimitropoulos/Panagiotis-Papadimitropoulos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
